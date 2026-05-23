@@ -1,0 +1,136 @@
+{
+  "project_name": "RK Woodwork & Custom Cabinetry",
+  "app_type": "marketing_site",
+  "theme": "dark",
+  "archetype": "Archetype 5: Jewel & Luxury (Premium, Depth, Craftsmanship)",
+  "vibe": "Ultra-premium, cinematic, tactile, old-money meets modern precision.",
+  "global_styles": {
+    "colors": {
+      "background": "#0C0A09",
+      "surface": "#1C1917",
+      "surface_elevated": "#292524",
+      "primary": "#B48954",
+      "primary_hover": "#9C7646",
+      "text_primary": "#FAFAF9",
+      "text_secondary": "#A8A29E",
+      "border": "#292524",
+      "overlay": "rgba(12, 10, 9, 0.6)"
+    },
+    "typography": {
+      "fonts": {
+        "heading": "Cormorant Garamond, serif",
+        "body": "Outfit, sans-serif"
+      },
+      "scale": {
+        "h1": "text-5xl sm:text-6xl lg:text-7xl tracking-tighter leading-none font-light",
+        "h2": "text-4xl sm:text-5xl tracking-tight leading-tight",
+        "h3": "text-2xl sm:text-3xl tracking-tight",
+        "h4": "text-xl font-medium tracking-wide uppercase text-primary/80",
+        "body": "text-base sm:text-lg leading-relaxed text-text_secondary",
+        "small": "text-sm uppercase tracking-[0.2em]"
+      },
+      "custom_rules": [
+        "Headings MUST NOT be bold (use font-light or font-normal) to maintain editorial elegance.",
+        "Overlines/Subtitles must use the 'small' style (wide tracking, uppercase, often in primary color)."
+      ]
+    },
+    "layout": {
+      "spacing": "Generous spacing. Use py-24 or py-32 for major sections.",
+      "container": "max-w-7xl mx-auto px-6 md:px-12",
+      "border_radius": "rounded-none for premium sharp edges on cards/images. rounded-full for floating action pill."
+    }
+  },
+  "components_strategy": {
+    "buttons": {
+      "primary": "bg-primary text-background hover:bg-primary_hover transition-colors rounded-none px-8 py-4 font-medium",
+      "secondary": "border border-border text-text_primary hover:bg-surface_elevated transition-colors rounded-none px-8 py-4",
+      "form_submit": "w-full bg-primary text-background rounded-none py-4 text-lg mt-4"
+    },
+    "inputs": {
+      "style": "bg-surface border-border text-text_primary rounded-none focus:border-primary focus:ring-1 focus:ring-primary h-12 px-4"
+    },
+    "glassmorphism": "Used strictly for the sticky header and floating pill. backdrop-blur-xl bg-[#0C0A09]/70 border-b border-[#292524]."
+  },
+  "motion_and_interactions": {
+    "scroll": "Lenis smooth scroll is MANDATORY for a weighty, premium feel.",
+    "hover_states": "Images should have a slow, subtle scale-up (scale-105 transition-transform duration-700).",
+    "parallax": "Apply framer-motion y-axis parallax to hero background and portfolio masonry columns."
+  },
+  "sections": [
+    {
+      "name": "Sticky Header",
+      "details": "Glassmorphic header (z-50). Logo left, minimal nav center, 'Request Quote' button right."
+    },
+    {
+      "name": "Hero Section",
+      "details": "Cinematic full-screen height (min-h-screen). Background uses 'dark_wood_texture' with a heavy black radial gradient overlay. H1: 'Masterful Cabinetry & Bespoke Furniture'. Subtitle: 'Crafted in Keysborough, Victoria'. Includes a sticky inline lead capture form (Name, Email, Phone) on the right side of the desktop view, or below text on mobile.",
+      "motion": "Text fade-in-up staggering. Parallax background."
+    },
+    {
+      "name": "Trust Strip",
+      "details": "Narrow horizontal band below hero. Small uppercase text: 'FAMILY-OWNED | SERVING VICTORIA | ANTIQUE CONSERVATION | CUSTOM DESIGN'."
+    },
+    {
+      "name": "Services (Bento Grid)",
+      "details": "Tetris-style asymmetrical grid. Showcasing Custom Kitchens (large span), Wardrobes, Vanities, Dining Tables, French Polishing, Antique Restoration. Use hover-reveal images or dark gradient overlays on background images.",
+      "motion": "Items fade in sequentially as they enter the viewport."
+    },
+    {
+      "name": "Process Timeline",
+      "details": "Vertical or zig-zag line connecting: Consult -> Design -> Craft -> Install. Beside the 'Craft' step, use the 'process_hands' image. Minimalist, text-heavy with large numbers (01, 02, 03)."
+    },
+    {
+      "name": "AI Design Studio (Feature)",
+      "details": "Two-column layout. Left: Text explaining 'Describe your dream piece for instant style ideas and a rough quote band'. Right: The 'ai_woodwork_blueprint' image. A text-area input with a 'Generate & Quote' button that captures lead details before showing results.",
+      "vibe": "Technological yet rooted in craftsmanship."
+    },
+    {
+      "name": "Portfolio Gallery",
+      "details": "Masonry layout of high-resolution work (kitchens, cabinets). No gaps or very thin 1px gaps. Images scale slowly on hover."
+    },
+    {
+      "name": "Testimonials",
+      "details": "Carousel/Swiper of client reviews. Large quote marks, elegant typography. Background color slightly elevated (surface)."
+    },
+    {
+      "name": "FAQ Accordion",
+      "details": "Shadcn accordion customized with sharp borders and primary color hover states. Address common objections (timelines, materials, pricing structure)."
+    },
+    {
+      "name": "Final CTA / Lead Capture",
+      "details": "Massive section, heavy typography. 'Ready to commission your piece?'. Large form collecting Name, Email, Phone, Project Details."
+    },
+    {
+      "name": "Floating Action Pill",
+      "details": "Fixed bottom-right corner. Pill shaped (rounded-full). 'Request Callback'. Opens a Shadcn Dialog modal with a quick phone capture form."
+    }
+  ],
+  "media_assets": {
+    "hero_bg": "https://static.prod-images.emergentagent.com/jobs/e097d24d-db8a-4fa9-b8d8-134ed9497082/images/73dcffc2102e53b4cef24b8afef89b279afb9d7de7d30b856d10565a982b7d1b.png",
+    "ai_woodwork_blueprint": "https://static.prod-images.emergentagent.com/jobs/e097d24d-db8a-4fa9-b8d8-134ed9497082/images/f4ca42777b9db3494394f54625818749f194e05e3cbcce89aca40f8f1c181ec7.png",
+    "portfolio_kitchen_1": "https://images.unsplash.com/photo-1639405069836-f82aa6dcb900?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjBjdXN0b20lMjBraXRjaGVuJTIwY2FiaW5ldHJ5fGVufDB8fHx8MTc3OTQ5NTA0Mnww&ixlib=rb-4.1.0&q=85",
+    "portfolio_kitchen_2": "https://images.unsplash.com/photo-1683629357963-adf2b1fa9ad9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBjdXN0b20lMjBraXRjaGVuJTIwY2FiaW5ldHJ5fGVufDB8fHx8MTc3OTQ5NTA0Mnww&ixlib=rb-4.1.0&q=85",
+    "portfolio_kitchen_3": "https://images.unsplash.com/photo-1682888818620-94875adf5bb9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBjdXN0b20lMjBraXRjaGVuJTIwY2FiaW5ldHJ5fGVufDB8fHx8MTc3OTQ5NTA0Mnww&ixlib=rb-4.1.0&q=85",
+    "process_hands": "https://images.pexels.com/photos/30907888/pexels-photo-30907888.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "service_antique": "https://images.unsplash.com/photo-1544691560-fc2053d97726?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzJ8MHwxfHNlYXJjaHwxfHxhbnRpcXVlJTIwZnVybml0dXJlJTIwcmVzdG9yYXRpb258ZW58MHx8fHwxNzc5NDk1MDQyfDA&ixlib=rb-4.1.0&q=85",
+    "service_woodworking": "https://images.unsplash.com/photo-1659930087003-2d64e33181f7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w7NTY2OTV8MHwxfHNlYXJjaHwxfHxjYXJwZW50ZXIlMjB3b29kd29ya2luZyUyMGNyYWZ0c21hbnNoaXAlMjBoYW5kc3xlbnwwfHx8fDE3Nzk0OTUwNDJ8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "testing_requirements": {
+    "attributes": "All interactive and key informational elements MUST include a data-testid attribute.",
+    "examples": [
+      "data-testid='lead-capture-phone-input'",
+      "data-testid='ai-studio-generate-btn'",
+      "data-testid='floating-callback-pill'"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the color palette. Do not inject default tailwind blues or purples.",
+    "Use pure HTML/Tailwind for the Bento Grid and Hero layout to maintain asymmetric creative freedom.",
+    "Use Shadcn UI for the Accordion (FAQ), Dialog (Callback Modal), and Forms, but strip their default borders/radii to match the 'rounded-none' premium aesthetic.",
+    "Install and configure Lenis for smooth scrolling.",
+    "The primary font is Cormorant Garamond for headings. Install via Google Fonts.",
+    "The secondary font is Outfit for body. Install via Google Fonts.",
+    "Ensure all form submissions capture Name, Phone, and Email as requested by the user's lead generation goal.",
+    "Build the website using .js / .jsx extensions (no TypeScript)."
+  ]
+}
