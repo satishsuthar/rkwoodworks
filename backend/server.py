@@ -194,10 +194,17 @@ async def ai_design_ideas(req: DesignIdeaRequest):
     ).with_model("anthropic", "claude-sonnet-4-5-20250929")
 
     user_text = f"Project type: {req.project_type or 'Not specified'}\nBrief: {req.description}"
-    try:
-        reply = await chat.send_message(UserMessage(text=user_text))
-    except Exception as e:
-        logger.error(f"LLM call failed: {e}")
+    reply = None
+    last_err = None
+    for attempt in range(2):
+        try:
+            reply = await chat.send_message(UserMessage(text=user_text))
+            break
+        except Exception as e:
+            last_err = e
+            logger.warning(f"LLM attempt {attempt + 1} failed: {e}")
+    if reply is None:
+        logger.error(f"LLM call failed after retry: {last_err}")
         raise HTTPException(502, "AI service temporarily unavailable")
 
     # Extract JSON from reply
